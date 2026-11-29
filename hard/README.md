@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 85 problems
+**Total:** 86 problems
 
 ## Problems
 
@@ -53,6 +53,7 @@
 | 1665 | [Minimum Initial Energy to Finish Tasks](1665-minimum-initial-energy-to-finish-tasks/) | `Array`, `Greedy`, `Sorting` | [✓](1665-minimum-initial-energy-to-finish-tasks/solution.py) | [✓](1665-minimum-initial-energy-to-finish-tasks/solution.java) | [read](https://yral.dev/leetcode/minimum-initial-energy-to-finish-tasks) |
 | 1840 | [Maximum Building Height](1840-maximum-building-height/) | `Array`, `Math`, `Greedy` | [✓](1840-maximum-building-height/solution.py) | [✓](1840-maximum-building-height/solution.java) | [read](https://yral.dev/leetcode/maximum-building-height) |
 | 1872 | [Stone Game VIII](1872-stone-game-viii/) | `Array`, `Math`, `Dynamic Programming`, `Prefix Sum`, `Game Theory`, `Suffix Maximum` | [✓](1872-stone-game-viii/solution.py) | [✓](1872-stone-game-viii/solution.java) | [read](https://yral.dev/leetcode/stone-game-viii) |
+| 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | `Union Find`, `Graph`, `Hash Set` | [✓](2076-process-restricted-friend-requests/solution.py) | [✓](2076-process-restricted-friend-requests/solution.java) | [read](https://yral.dev/leetcode/process-restricted-friend-requests) |
 | 2213 | [Longest Substring of One Repeating Character](2213-longest-substring-of-one-repeating-character/) | `String`, `Segment Tree`, `Divide and Conquer`, `Array` | [✓](2213-longest-substring-of-one-repeating-character/solution.py) | [✓](2213-longest-substring-of-one-repeating-character/solution.java) | [read](https://yral.dev/leetcode/longest-substring-of-one-repeating-character) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](2267-check-if-there-is-a-valid-parentheses-string-path/) | `Array`, `Dynamic Programming`, `Matrix`, `Bit Manipulation` | [✓](2267-check-if-there-is-a-valid-parentheses-string-path/solution.py) | [✓](2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) | [read](https://yral.dev/leetcode/check-if-there-is-a-valid-parentheses-string-path) |
 | 2463 | [Minimum Total Distance Traveled](2463-minimum-total-distance-traveled/) | `Array`, `Dynamic Programming`, `Sorting` | [✓](2463-minimum-total-distance-traveled/solution.py) | [✓](2463-minimum-total-distance-traveled/solution.java) | [read](https://yral.dev/leetcode/minimum-total-distance-traveled) |
