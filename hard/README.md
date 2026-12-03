@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 86 problems
+**Total:** 87 problems
 
 ## Problems
 
@@ -40,6 +40,7 @@
 | 887 | [Super Egg Drop](887-super-egg-drop/) | `Math`, `Dynamic Programming`, `Binary Search` | [✓](887-super-egg-drop/solution.py) | [✓](887-super-egg-drop/solution.java) | [read](https://yral.dev/leetcode/super-egg-drop) |
 | 940 | [Distinct Subsequences II](940-distinct-subsequences-ii/) | `String`, `Dynamic Programming`, `Counting` | [✓](940-distinct-subsequences-ii/solution.py) | [✓](940-distinct-subsequences-ii/solution.java) | [read](https://yral.dev/leetcode/distinct-subsequences-ii) |
 | 1096 | [Brace Expansion II](1096-brace-expansion-ii/) | `String`, `Backtracking`, `Stack`, `Breadth-First Search` | [✓](1096-brace-expansion-ii/solution.py) | [✓](1096-brace-expansion-ii/solution.java) | [read](https://yral.dev/leetcode/brace-expansion-ii) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](1203-sort-items-by-groups-respecting-dependencies/) | `Depth-First Search`, `Breadth-First Search`, `Topological Sort` | [✓](1203-sort-items-by-groups-respecting-dependencies/solution.py) | [✓](1203-sort-items-by-groups-respecting-dependencies/solution.java) | [read](https://yral.dev/leetcode/sort-items-by-groups-respecting-dependencies) |
 | 1301 | [Number of Paths with Max Score](1301-number-of-paths-with-max-score/) | `Array`, `Dynamic Programming`, `Matrix` | [✓](1301-number-of-paths-with-max-score/solution.py) | [✓](1301-number-of-paths-with-max-score/solution.java) | [read](https://yral.dev/leetcode/number-of-paths-with-max-score) |
 | 1320 | [Minimum Distance to Type a Word Using Two Fingers](1320-minimum-distance-to-type-a-word-using-two-fingers/) | `String`, `Dynamic Programming` | [✓](1320-minimum-distance-to-type-a-word-using-two-fingers/solution.py) | [✓](1320-minimum-distance-to-type-a-word-using-two-fingers/solution.java) | [read](https://yral.dev/leetcode/minimum-distance-to-type-a-word-using-two-fingers) |
 | 1340 | [Jump Game V](1340-jump-game-v/) | `Array`, `Dynamic Programming`, `DFS`, `Memoization` | [✓](1340-jump-game-v/solution.py) | [✓](1340-jump-game-v/solution.java) | [read](https://yral.dev/leetcode/jump-game-v) |
