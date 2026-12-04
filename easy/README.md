@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 66 problems
+**Total:** 67 problems
 
 ## Problems
 
@@ -73,4 +73,5 @@
 | 3838 | [Weighted Word Mapping](3838-weighted-word-mapping/) | `Array`, `String`, `Hash Table` | [✓](3838-weighted-word-mapping/solution.py) | [✓](3838-weighted-word-mapping/solution.java) | [read](https://yral.dev/leetcode/weighted-word-mapping) |
 | 3870 | [Count Commas in Range](3870-count-commas-in-range/) | `Math`, `Counting` | [✓](3870-count-commas-in-range/solution.py) | [✓](3870-count-commas-in-range/solution.java) | [read](https://yral.dev/leetcode/count-commas-in-range) |
 | 3875 | [Construct Uniform Parity Array I](3875-construct-uniform-parity-array-i/) | `Array`, `Math`, `Counting`, `Greedy` | [✓](3875-construct-uniform-parity-array-i/solution.py) | [✓](3875-construct-uniform-parity-array-i/solution.java) | [read](https://yral.dev/leetcode/construct-uniform-parity-array-i) |
+| 3884 | [First Matching Character from Both Ends](3884-first-matching-character-from-both-ends/) | `Two Pointers`, `String` | [✓](3884-first-matching-character-from-both-ends/solution.py) | [✓](3884-first-matching-character-from-both-ends/solution.java) | [read](https://yral.dev/leetcode/first-matching-character-from-both-ends) |
 | 3903 | [Smallest Stable Index I](3903-smallest-stable-index-i/) | `Array`, `Prefix Sum`, `Prefix Maximum`, `Suffix Minimum` | [✓](3903-smallest-stable-index-i/solution.py) | [✓](3903-smallest-stable-index-i/solution.java) | [read](https://yral.dev/leetcode/smallest-stable-index-i) |
