@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 143 problems
+**Total:** 144 problems
 
 ## Problems
 
@@ -116,6 +116,7 @@
 | 3532 | [Path Existence Queries in a Graph I](3532-path-existence-queries-in-a-graph-i/) | `Array`, `Union Find`, `Prefix Sum` | [✓](3532-path-existence-queries-in-a-graph-i/solution.py) | [✓](3532-path-existence-queries-in-a-graph-i/solution.java) | [read](https://yral.dev/leetcode/path-existence-queries-in-a-graph-i) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](3551-minimum-swaps-to-sort-by-digit-sum/) | `Array`, `Hash Table`, `Sorting` | [✓](3551-minimum-swaps-to-sort-by-digit-sum/solution.py) | [✓](3551-minimum-swaps-to-sort-by-digit-sum/solution.java) | [read](https://yral.dev/leetcode/minimum-swaps-to-sort-by-digit-sum) |
 | 3558 | [Number of Ways to Assign Edge Weights I](3558-number-of-ways-to-assign-edge-weights-i/) | `Tree`, `BFS`, `DFS`, `Math` | [✓](3558-number-of-ways-to-assign-edge-weights-i/solution.py) | [✓](3558-number-of-ways-to-assign-edge-weights-i/solution.java) | [read](https://yral.dev/leetcode/number-of-ways-to-assign-edge-weights-i) |
+| 3561 | [Resulting String After Adjacent Removals](3561-resulting-string-after-adjacent-removals/) | `String`, `Stack`, `Simulation` | [✓](3561-resulting-string-after-adjacent-removals/solution.py) | [✓](3561-resulting-string-after-adjacent-removals/solution.java) | [read](https://yral.dev/leetcode/resulting-string-after-adjacent-removals) |
 | 3568 | [Minimum Moves to Clean the Classroom](3568-minimum-moves-to-clean-the-classroom/) | `Array`, `BFS`, `Bit Manipulation`, `Matrix`, `Graph` | [✓](3568-minimum-moves-to-clean-the-classroom/solution.py) | [✓](3568-minimum-moves-to-clean-the-classroom/solution.java) | [read](https://yral.dev/leetcode/minimum-moves-to-clean-the-classroom) |
 | 3612 | [Process String with Special Operations I](3612-process-string-with-special-operations-i/) | `String`, `Simulation`, `Stack` | [✓](3612-process-string-with-special-operations-i/solution.py) | [✓](3612-process-string-with-special-operations-i/solution.java) | [read](https://yral.dev/leetcode/process-string-with-special-operations-i) |
 | 3619 | [Count Islands with Total Value Divisible by K](3619-count-islands-with-total-value-divisible-by-k/) | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [✓](3619-count-islands-with-total-value-divisible-by-k/solution.py) | [✓](3619-count-islands-with-total-value-divisible-by-k/solution.java) | [read](https://yral.dev/leetcode/count-islands-with-total-value-divisible-by-k) |
