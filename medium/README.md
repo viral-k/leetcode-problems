@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 144 problems
+**Total:** 145 problems
 
 ## Problems
 
@@ -73,6 +73,7 @@
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](2033-minimum-operations-to-make-a-uni-value-grid/) | `Array`, `Math`, `Sorting`, `Matrix` | [✓](2033-minimum-operations-to-make-a-uni-value-grid/solution.py) | [✓](2033-minimum-operations-to-make-a-uni-value-grid/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-make-a-uni-value-grid) |
 | 2069 | [Walking Robot Simulation II](2069-walking-robot-simulation-ii/) | `Design`, `Simulation` | [✓](2069-walking-robot-simulation-ii/solution.py) | [✓](2069-walking-robot-simulation-ii/solution.java) | [read](https://yral.dev/leetcode/walking-robot-simulation-ii) |
 | 2075 | [Decode the Slanted Ciphertext](2075-decode-the-slanted-ciphertext/) | `String`, `Matrix`, `Simulation` | [✓](2075-decode-the-slanted-ciphertext/solution.py) | [✓](2075-decode-the-slanted-ciphertext/solution.java) | [read](https://yral.dev/leetcode/decode-the-slanted-ciphertext) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | `String`, `Dynamic Programming`, `Greedy` | [✓](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) | [✓](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.java) | [read](https://yral.dev/leetcode/minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | 2091 | [Removing Minimum and Maximum from Array](2091-removing-minimum-and-maximum-from-array/) | `Array`, `Greedy` | [✓](2091-removing-minimum-and-maximum-from-array/solution.py) | [✓](2091-removing-minimum-and-maximum-from-array/solution.java) | [read](https://yral.dev/leetcode/removing-minimum-and-maximum-from-array) |
 | 2095 | [Delete the Middle Node of a Linked List](2095-delete-the-middle-node-of-a-linked-list/) | `Linked List`, `Two Pointers` | [✓](2095-delete-the-middle-node-of-a-linked-list/solution.py) | [✓](2095-delete-the-middle-node-of-a-linked-list/solution.java) | [read](https://yral.dev/leetcode/delete-the-middle-node-of-a-linked-list) |
 | 2126 | [Destroying Asteroids](2126-destroying-asteroids/) | `Array`, `Greedy`, `Counting Sort` | [✓](2126-destroying-asteroids/solution.py) | [✓](2126-destroying-asteroids/solution.java) | [read](https://yral.dev/leetcode/destroying-asteroids) |
