@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 145 problems
+**Total:** 146 problems
 
 ## Problems
 
@@ -80,6 +80,7 @@
 | 2130 | [Maximum Twin Sum of a Linked List](2130-maximum-twin-sum-of-a-linked-list/) | `Linked List`, `Two Pointers`, `Stack` | [✓](2130-maximum-twin-sum-of-a-linked-list/solution.py) | [✓](2130-maximum-twin-sum-of-a-linked-list/solution.java) | [read](https://yral.dev/leetcode/maximum-twin-sum-of-a-linked-list) |
 | 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/) | `Array`, `Two Pointers` | [✓](2161-partition-array-according-to-given-pivot/solution.py) | [✓](2161-partition-array-according-to-given-pivot/solution.java) | [read](https://yral.dev/leetcode/partition-array-according-to-given-pivot) |
 | 2196 | [Create Binary Tree from Descriptions](2196-create-binary-tree-from-descriptions/) | `Array`, `Hash Table`, `Tree`, `Binary Tree` | [✓](2196-create-binary-tree-from-descriptions/solution.py) | [✓](2196-create-binary-tree-from-descriptions/solution.java) | [read](https://yral.dev/leetcode/create-binary-tree-from-descriptions) |
+| 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | `Array`, `Prefix Sum` | [✓](2256-minimum-average-difference/solution.py) | [✓](2256-minimum-average-difference/solution.java) | [read](https://yral.dev/leetcode/minimum-average-difference) |
 | 2265 | [Count Nodes Equal to Average of Subtree](2265-count-nodes-equal-to-average-of-subtree/) | `Tree`, `DFS`, `Binary Tree`, `Recursion` | [✓](2265-count-nodes-equal-to-average-of-subtree/solution.py) | [✓](2265-count-nodes-equal-to-average-of-subtree/solution.java) | [read](https://yral.dev/leetcode/count-nodes-equal-to-average-of-subtree) |
 | 2266 | [Count Number of Texts](2266-count-number-of-texts/) | `Hash Table`, `Math`, `String`, `Dynamic Programming` | [✓](2266-count-number-of-texts/solution.py) | [✓](2266-count-number-of-texts/solution.java) | [read](https://yral.dev/leetcode/count-number-of-texts) |
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | `Array`, `Math`, `Binary Search`, `Sorting`, `Heap (Priority Queue)`, `Greedy`, `Counting` | [✓](2333-minimum-sum-of-squared-difference/solution.py) | [✓](2333-minimum-sum-of-squared-difference/solution.java) | [read](https://yral.dev/leetcode/minimum-sum-of-squared-difference) |
