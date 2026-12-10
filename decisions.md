@@ -160,3 +160,10 @@ Binary search on the length plus rolling hashes is the expected solution:
 O(n log n), and it can collide. The automaton is O(n) expected and compares
 exactly. Tradeoff: more code and a hash map per state (about 2n maps; the Java
 passes under -Xmx256m at n = 1e5). The fetched tags were left as they are.
+
+## 2026-12-09 — 2301 uses Shift-And bitsets instead of checking every window
+
+Checking every window is O(n·m), up to 25M character checks, which is slow in
+Python. Shift-And keeps one acceptance mask per character (built from position
+masks plus the mappings) and runs in O(n·m/64); n = m = 5000 takes about 2 ms
+in Python. Tradeoff: the Java needs a hand-written multi-word shift over a long[].
