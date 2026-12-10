@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 146 problems
+**Total:** 147 problems
 
 ## Problems
 
@@ -83,6 +83,7 @@
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | `Array`, `Prefix Sum` | [✓](2256-minimum-average-difference/solution.py) | [✓](2256-minimum-average-difference/solution.java) | [read](https://yral.dev/leetcode/minimum-average-difference) |
 | 2265 | [Count Nodes Equal to Average of Subtree](2265-count-nodes-equal-to-average-of-subtree/) | `Tree`, `DFS`, `Binary Tree`, `Recursion` | [✓](2265-count-nodes-equal-to-average-of-subtree/solution.py) | [✓](2265-count-nodes-equal-to-average-of-subtree/solution.java) | [read](https://yral.dev/leetcode/count-nodes-equal-to-average-of-subtree) |
 | 2266 | [Count Number of Texts](2266-count-number-of-texts/) | `Hash Table`, `Math`, `String`, `Dynamic Programming` | [✓](2266-count-number-of-texts/solution.py) | [✓](2266-count-number-of-texts/solution.java) | [read](https://yral.dev/leetcode/count-number-of-texts) |
+| 2295 | [Replace Elements in an Array](2295-replace-elements-in-an-array/) | `Array`, `Hash Table`, `Simulation` | [✓](2295-replace-elements-in-an-array/solution.py) | [✓](2295-replace-elements-in-an-array/solution.java) | [read](https://yral.dev/leetcode/replace-elements-in-an-array) |
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | `Array`, `Math`, `Binary Search`, `Sorting`, `Heap (Priority Queue)`, `Greedy`, `Counting` | [✓](2333-minimum-sum-of-squared-difference/solution.py) | [✓](2333-minimum-sum-of-squared-difference/solution.java) | [read](https://yral.dev/leetcode/minimum-sum-of-squared-difference) |
 | 2452 | [Words Within Two Edits of Dictionary](2452-words-within-two-edits-of-dictionary/) | `Array`, `String` | [✓](2452-words-within-two-edits-of-dictionary/solution.py) | [✓](2452-words-within-two-edits-of-dictionary/solution.java) | [read](https://yral.dev/leetcode/words-within-two-edits-of-dictionary) |
 | 2492 | [Minimum Score of a Path Between Two Cities](2492-minimum-score-of-a-path-between-two-cities/) | `BFS`, `DFS`, `Union Find`, `Graph` | [✓](2492-minimum-score-of-a-path-between-two-cities/solution.py) | [✓](2492-minimum-score-of-a-path-between-two-cities/solution.java) | [read](https://yral.dev/leetcode/minimum-score-of-a-path-between-two-cities) |
