@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 148 problems
+**Total:** 149 problems
 
 ## Problems
 
@@ -138,6 +138,7 @@
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](3720-lexicographically-smallest-permutation-greater-than-target/) | `String`, `Greedy`, `Counting`, `Sorting` | [✓](3720-lexicographically-smallest-permutation-greater-than-target/solution.py) | [✓](3720-lexicographically-smallest-permutation-greater-than-target/solution.java) | [read](https://yral.dev/leetcode/lexicographically-smallest-permutation-greater-than-target) |
 | 3723 | [Maximize Sum of Squares of Digits](3723-maximize-sum-of-squares-of-digits/) | `Math`, `Greedy` | [✓](3723-maximize-sum-of-squares-of-digits/solution.py) | [✓](3723-maximize-sum-of-squares-of-digits/solution.java) | [read](https://yral.dev/leetcode/maximize-sum-of-squares-of-digits) |
 | 3727 | [Maximum Alternating Sum of Squares](3727-maximum-alternating-sum-of-squares/) | `Array`, `Greedy`, `Sorting` | [✓](3727-maximum-alternating-sum-of-squares/solution.py) | [✓](3727-maximum-alternating-sum-of-squares/solution.java) | [read](https://yral.dev/leetcode/maximum-alternating-sum-of-squares) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | `Array`, `Math`, `Greedy`, `Sorting` | [✓](3732-maximum-product-of-three-elements-after-one-replacement/solution.py) | [✓](3732-maximum-product-of-three-elements-after-one-replacement/solution.java) | [read](https://yral.dev/leetcode/maximum-product-of-three-elements-after-one-replacement) |
 | 3737 | [Count Subarrays with Majority Element I](3737-count-subarrays-with-majority-element-i/) | `Array`, `Counting` | [✓](3737-count-subarrays-with-majority-element-i/solution.py) | [✓](3737-count-subarrays-with-majority-element-i/solution.java) | [read](https://yral.dev/leetcode/count-subarrays-with-majority-element-i) |
 | 3741 | [Minimum Distance Between Three Equal Elements II](3741-minimum-distance-between-three-equal-elements-ii/) | `Array`, `Hash Table` | [✓](3741-minimum-distance-between-three-equal-elements-ii/solution.py) | [✓](3741-minimum-distance-between-three-equal-elements-ii/solution.java) | [read](https://yral.dev/leetcode/minimum-distance-between-three-equal-elements-ii) |
 | 3742 | [Maximum Path Score in a Grid](3742-maximum-path-score-in-a-grid/) | `Array`, `Matrix`, `Dynamic Programming` | [✓](3742-maximum-path-score-in-a-grid/solution.py) | [✓](3742-maximum-path-score-in-a-grid/solution.java) | [read](https://yral.dev/leetcode/maximum-path-score-in-a-grid) |
