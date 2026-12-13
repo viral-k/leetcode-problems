@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 91 problems
+**Total:** 92 problems
 
 ## Problems
 
@@ -39,6 +39,7 @@
 | 295 | [Find Median from Data Stream](295-find-median-from-data-stream/) | `Two Pointers`, `Design`, `Sorting`, `Heap (Priority Queue)` | [✓](295-find-median-from-data-stream/solution.py) | [✓](295-find-median-from-data-stream/solution.java) | [read](https://yral.dev/leetcode/find-median-from-data-stream) |
 | 297 | [Serialize and Deserialize Binary Tree](297-serialize-and-deserialize-binary-tree/) | `String`, `Tree`, `Depth-First Search`, `Breadth-First Search`, `Design`, `Binary Tree` | [✓](297-serialize-and-deserialize-binary-tree/solution.py) | [✓](297-serialize-and-deserialize-binary-tree/solution.java) | [read](https://yral.dev/leetcode/serialize-and-deserialize-binary-tree) |
 | 301 | [Remove Invalid Parentheses](301-remove-invalid-parentheses/) | `String`, `Backtracking`, `Breadth-First Search` | [✓](301-remove-invalid-parentheses/solution.py) | [✓](301-remove-invalid-parentheses/solution.java) | [read](https://yral.dev/leetcode/remove-invalid-parentheses) |
+| 321 | [Create Maximum Number](321-create-maximum-number/) | `Array`, `Two Pointers`, `Stack`, `Greedy`, `Monotonic Stack` | [✓](321-create-maximum-number/solution.py) | [✓](321-create-maximum-number/solution.java) | [read](https://yral.dev/leetcode/create-maximum-number) |
 | 887 | [Super Egg Drop](887-super-egg-drop/) | `Math`, `Dynamic Programming`, `Binary Search` | [✓](887-super-egg-drop/solution.py) | [✓](887-super-egg-drop/solution.java) | [read](https://yral.dev/leetcode/super-egg-drop) |
 | 940 | [Distinct Subsequences II](940-distinct-subsequences-ii/) | `String`, `Dynamic Programming`, `Counting` | [✓](940-distinct-subsequences-ii/solution.py) | [✓](940-distinct-subsequences-ii/solution.java) | [read](https://yral.dev/leetcode/distinct-subsequences-ii) |
 | 1096 | [Brace Expansion II](1096-brace-expansion-ii/) | `String`, `Backtracking`, `Stack`, `Breadth-First Search` | [✓](1096-brace-expansion-ii/solution.py) | [✓](1096-brace-expansion-ii/solution.java) | [read](https://yral.dev/leetcode/brace-expansion-ii) |
