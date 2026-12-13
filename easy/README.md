@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 67 problems
+**Total:** 68 problems
 
 ## Problems
 
@@ -27,6 +27,7 @@
 | 1752 | [Check if Array Is Sorted and Rotated](1752-check-if-array-is-sorted-and-rotated/) | `Array` | [✓](1752-check-if-array-is-sorted-and-rotated/solution.py) | [✓](1752-check-if-array-is-sorted-and-rotated/solution.java) | [read](https://yral.dev/leetcode/check-if-array-is-sorted-and-rotated) |
 | 1758 | [Minimum Changes to Make Alternating Binary String](1758-minimum-changes-to-make-alternating-binary-string/) | `String`, `Greedy` | [✓](1758-minimum-changes-to-make-alternating-binary-string/solution.py) | [✓](1758-minimum-changes-to-make-alternating-binary-string/solution.java) | [read](https://yral.dev/leetcode/minimum-changes-to-make-alternating-binary-string) |
 | 1784 | [Check if Binary String Has at Most One Segment of Ones](1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | `String` | [✓](1784-check-if-binary-string-has-at-most-one-segment-of-ones/solution.py) | [✓](1784-check-if-binary-string-has-at-most-one-segment-of-ones/solution.java) | [read](https://yral.dev/leetcode/check-if-binary-string-has-at-most-one-segment-of-ones) |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | `String` | [✓](1844-replace-all-digits-with-characters/solution.py) | [✓](1844-replace-all-digits-with-characters/solution.java) | [read](https://yral.dev/leetcode/replace-all-digits-with-characters) |
 | 1848 | [Minimum Distance to the Target Element](1848-minimum-distance-to-the-target-element/) | `Array` | [✓](1848-minimum-distance-to-the-target-element/solution.py) | [✓](1848-minimum-distance-to-the-target-element/solution.java) | [read](https://yral.dev/leetcode/minimum-distance-to-the-target-element) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](1967-number-of-strings-that-appear-as-substrings-in-word/) | `Array`, `String`, `String Matching` | [✓](1967-number-of-strings-that-appear-as-substrings-in-word/solution.py) | [✓](1967-number-of-strings-that-appear-as-substrings-in-word/solution.java) | [read](https://yral.dev/leetcode/number-of-strings-that-appear-as-substrings-in-word) |
 | 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | `Array`, `Math`, `Number Theory` | [✓](1979-find-greatest-common-divisor-of-array/solution.py) | [✓](1979-find-greatest-common-divisor-of-array/solution.java) | [read](https://yral.dev/leetcode/find-greatest-common-divisor-of-array) |
