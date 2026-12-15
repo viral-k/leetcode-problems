@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 149 problems
+**Total:** 150 problems
 
 ## Problems
 
@@ -69,6 +69,7 @@
 | 1882 | [Process Tasks Using Servers](1882-process-tasks-using-servers/) | `Array`, `Heap (Priority Queue)` | [✓](1882-process-tasks-using-servers/solution.py) | [✓](1882-process-tasks-using-servers/solution.java) | [read](https://yral.dev/leetcode/process-tasks-using-servers) |
 | 1914 | [Cyclically Rotating a Grid](1914-cyclically-rotating-a-grid/) | `Array`, `Matrix`, `Simulation` | [✓](1914-cyclically-rotating-a-grid/solution.py) | [✓](1914-cyclically-rotating-a-grid/solution.java) | [read](https://yral.dev/leetcode/cyclically-rotating-a-grid) |
 | 1927 | [Sum Game](1927-sum-game/) | `Math`, `Greedy`, `String`, `Game Theory` | [✓](1927-sum-game/solution.py) | [✓](1927-sum-game/solution.java) | [read](https://yral.dev/leetcode/sum-game) |
+| 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | `Array`, `Depth-First Search`, `Breadth-First Search`, `Matrix` | [✓](1992-find-all-groups-of-farmland/solution.py) | [✓](1992-find-all-groups-of-farmland/solution.java) | [read](https://yral.dev/leetcode/find-all-groups-of-farmland) |
 | 2029 | [Stone Game IX](2029-stone-game-ix/) | `Array`, `Math`, `Greedy`, `Counting`, `Game Theory` | [✓](2029-stone-game-ix/solution.py) | [✓](2029-stone-game-ix/solution.java) | [read](https://yral.dev/leetcode/stone-game-ix) |
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](2033-minimum-operations-to-make-a-uni-value-grid/) | `Array`, `Math`, `Sorting`, `Matrix` | [✓](2033-minimum-operations-to-make-a-uni-value-grid/solution.py) | [✓](2033-minimum-operations-to-make-a-uni-value-grid/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-make-a-uni-value-grid) |
 | 2069 | [Walking Robot Simulation II](2069-walking-robot-simulation-ii/) | `Design`, `Simulation` | [✓](2069-walking-robot-simulation-ii/solution.py) | [✓](2069-walking-robot-simulation-ii/solution.java) | [read](https://yral.dev/leetcode/walking-robot-simulation-ii) |
