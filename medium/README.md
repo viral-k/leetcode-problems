@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 150 problems
+**Total:** 151 problems
 
 ## Problems
 
@@ -141,6 +141,7 @@
 | 3727 | [Maximum Alternating Sum of Squares](3727-maximum-alternating-sum-of-squares/) | `Array`, `Greedy`, `Sorting` | [✓](3727-maximum-alternating-sum-of-squares/solution.py) | [✓](3727-maximum-alternating-sum-of-squares/solution.java) | [read](https://yral.dev/leetcode/maximum-alternating-sum-of-squares) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | `Array`, `Math`, `Greedy`, `Sorting` | [✓](3732-maximum-product-of-three-elements-after-one-replacement/solution.py) | [✓](3732-maximum-product-of-three-elements-after-one-replacement/solution.java) | [read](https://yral.dev/leetcode/maximum-product-of-three-elements-after-one-replacement) |
 | 3737 | [Count Subarrays with Majority Element I](3737-count-subarrays-with-majority-element-i/) | `Array`, `Counting` | [✓](3737-count-subarrays-with-majority-element-i/solution.py) | [✓](3737-count-subarrays-with-majority-element-i/solution.java) | [read](https://yral.dev/leetcode/count-subarrays-with-majority-element-i) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | `Array`, `Dynamic Programming` | [✓](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.py) | [✓](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.java) | [read](https://yral.dev/leetcode/longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | 3741 | [Minimum Distance Between Three Equal Elements II](3741-minimum-distance-between-three-equal-elements-ii/) | `Array`, `Hash Table` | [✓](3741-minimum-distance-between-three-equal-elements-ii/solution.py) | [✓](3741-minimum-distance-between-three-equal-elements-ii/solution.java) | [read](https://yral.dev/leetcode/minimum-distance-between-three-equal-elements-ii) |
 | 3742 | [Maximum Path Score in a Grid](3742-maximum-path-score-in-a-grid/) | `Array`, `Matrix`, `Dynamic Programming` | [✓](3742-maximum-path-score-in-a-grid/solution.py) | [✓](3742-maximum-path-score-in-a-grid/solution.java) | [read](https://yral.dev/leetcode/maximum-path-score-in-a-grid) |
 | 3751 | [Total Waviness of Numbers in Range I](3751-total-waviness-of-numbers-in-range-i/) | `Math`, `Simulation` | [✓](3751-total-waviness-of-numbers-in-range-i/solution.py) | [✓](3751-total-waviness-of-numbers-in-range-i/solution.java) | [read](https://yral.dev/leetcode/total-waviness-of-numbers-in-range-i) |
