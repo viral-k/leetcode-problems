@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 151 problems
+**Total:** 152 problems
 
 ## Problems
 
@@ -151,6 +151,7 @@
 | 3863 | [Minimum Operations to Sort a String](3863-minimum-operations-to-sort-a-string/) | `String` | [✓](3863-minimum-operations-to-sort-a-string/solution.py) | [✓](3863-minimum-operations-to-sort-a-string/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-sort-a-string) |
 | 3867 | [Sum of GCD of Formed Pairs](3867-sum-of-gcd-of-formed-pairs/) | `Array`, `Math`, `Number Theory`, `Sorting`, `Two Pointers`, `Simulation` | [✓](3867-sum-of-gcd-of-formed-pairs/solution.py) | [✓](3867-sum-of-gcd-of-formed-pairs/solution.java) | [read](https://yral.dev/leetcode/sum-of-gcd-of-formed-pairs) |
 | 3871 | [Count Commas in Range II](3871-count-commas-in-range-ii/) | `Math`, `Counting` | [✓](3871-count-commas-in-range-ii/solution.py) | [✓](3871-count-commas-in-range-ii/solution.java) | [read](https://yral.dev/leetcode/count-commas-in-range-ii) |
+| 3872 | [Longest Arithmetic Sequence After Changing at Most One Element](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | `Array`, `Enumeration` | [✓](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) | [✓](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.java) | [read](https://yral.dev/leetcode/longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | 3876 | [Construct Uniform Parity Array II](3876-construct-uniform-parity-array-ii/) | `Array`, `Math`, `Counting`, `Greedy` | [✓](3876-construct-uniform-parity-array-ii/solution.py) | [✓](3876-construct-uniform-parity-array-ii/solution.java) | [read](https://yral.dev/leetcode/construct-uniform-parity-array-ii) |
 | 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Matrix` | [✓](3882-minimum-xor-path-in-a-grid/solution.py) | [✓](3882-minimum-xor-path-in-a-grid/solution.java) | [read](https://yral.dev/leetcode/minimum-xor-path-in-a-grid) |
 | 3904 | [Smallest Stable Index II](3904-smallest-stable-index-ii/) | `Array`, `Prefix Sum`, `Prefix Maximum`, `Suffix Minimum` | [✓](3904-smallest-stable-index-ii/solution.py) | [✓](3904-smallest-stable-index-ii/solution.java) | [read](https://yral.dev/leetcode/smallest-stable-index-ii) |
