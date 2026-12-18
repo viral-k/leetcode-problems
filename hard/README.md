@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 94 problems
+**Total:** 95 problems
 
 ## Problems
 
@@ -82,6 +82,7 @@
 | 3414 | [Maximum Score of Non-overlapping Intervals](3414-maximum-score-of-non-overlapping-intervals/) | `Array`, `Binary Search`, `Dynamic Programming`, `Sorting` | [✓](3414-maximum-score-of-non-overlapping-intervals/solution.py) | [✓](3414-maximum-score-of-non-overlapping-intervals/solution.java) | [read](https://yral.dev/leetcode/maximum-score-of-non-overlapping-intervals) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](3420-count-non-decreasing-subarrays-after-k-operations/) | `Array`, `Stack`, `Segment Tree`, `Sliding Window`, `Monotonic Stack` | [✓](3420-count-non-decreasing-subarrays-after-k-operations/solution.py) | [✓](3420-count-non-decreasing-subarrays-after-k-operations/solution.java) | [read](https://yral.dev/leetcode/count-non-decreasing-subarrays-after-k-operations) |
 | 3464 | [Maximize the Distance Between Points on a Square](3464-maximize-the-distance-between-points-on-a-square/) | `Array`, `Binary Search`, `Greedy` | [✓](3464-maximize-the-distance-between-points-on-a-square/solution.py) | [✓](3464-maximize-the-distance-between-points-on-a-square/solution.java) | [read](https://yral.dev/leetcode/maximize-the-distance-between-points-on-a-square) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](3500-minimum-cost-to-divide-array-into-subarrays/) | `Array`, `Dynamic Programming`, `Prefix Sum` | [✓](3500-minimum-cost-to-divide-array-into-subarrays/solution.py) | [✓](3500-minimum-cost-to-divide-array-into-subarrays/solution.java) | [read](https://yral.dev/leetcode/minimum-cost-to-divide-array-into-subarrays) |
 | 3501 | [Maximize Active Section with Trade II](3501-maximize-active-section-with-trade-ii/) | `String`, `Binary Search`, `Sparse Table`, `Prefix Sum`, `Greedy` | [✓](3501-maximize-active-section-with-trade-ii/solution.py) | [✓](3501-maximize-active-section-with-trade-ii/solution.java) | [read](https://yral.dev/leetcode/maximize-active-section-with-trade-ii) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | `Array`, `Hash Table`, `Math`, `Dynamic Programming`, `Sliding Window`, `Heap (Priority Queue)` | [✓](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/solution.py) | [✓](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | 3518 | [Smallest Palindromic Rearrangement II](3518-smallest-palindromic-rearrangement-ii/) | `String`, `Combinatorics`, `Greedy`, `Counting`, `Math` | [✓](3518-smallest-palindromic-rearrangement-ii/solution.py) | [✓](3518-smallest-palindromic-rearrangement-ii/solution.java) | [read](https://yral.dev/leetcode/smallest-palindromic-rearrangement-ii) |
