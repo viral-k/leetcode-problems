@@ -12,8 +12,8 @@ Every solution also has its own page at **[yral.dev/leetcode](https://yral.dev/l
 |------------|--------|----------|
 | Easy       | 68      | [View](easy/README.md) |
 | Medium     | 152      | [View](medium/README.md) |
-| Hard       | 94      | [View](hard/README.md) |
-| **Total**  | **314**  | |
+| Hard       | 95      | [View](hard/README.md) |
+| **Total**  | **315**  | |
 
 ## Topics Covered
 
