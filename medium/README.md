@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 152 problems
+**Total:** 153 problems
 
 ## Problems
 
@@ -77,6 +77,7 @@
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | `String`, `Dynamic Programming`, `Greedy` | [✓](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) | [✓](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.java) | [read](https://yral.dev/leetcode/minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | 2091 | [Removing Minimum and Maximum from Array](2091-removing-minimum-and-maximum-from-array/) | `Array`, `Greedy` | [✓](2091-removing-minimum-and-maximum-from-array/solution.py) | [✓](2091-removing-minimum-and-maximum-from-array/solution.java) | [read](https://yral.dev/leetcode/removing-minimum-and-maximum-from-array) |
 | 2095 | [Delete the Middle Node of a Linked List](2095-delete-the-middle-node-of-a-linked-list/) | `Linked List`, `Two Pointers` | [✓](2095-delete-the-middle-node-of-a-linked-list/solution.py) | [✓](2095-delete-the-middle-node-of-a-linked-list/solution.java) | [read](https://yral.dev/leetcode/delete-the-middle-node-of-a-linked-list) |
+| 2104 | [Sum of Subarray Ranges](2104-sum-of-subarray-ranges/) | `Array`, `Stack`, `Monotonic Stack` | [✓](2104-sum-of-subarray-ranges/solution.py) | [✓](2104-sum-of-subarray-ranges/solution.java) | [read](https://yral.dev/leetcode/sum-of-subarray-ranges) |
 | 2126 | [Destroying Asteroids](2126-destroying-asteroids/) | `Array`, `Greedy`, `Counting Sort` | [✓](2126-destroying-asteroids/solution.py) | [✓](2126-destroying-asteroids/solution.java) | [read](https://yral.dev/leetcode/destroying-asteroids) |
 | 2130 | [Maximum Twin Sum of a Linked List](2130-maximum-twin-sum-of-a-linked-list/) | `Linked List`, `Two Pointers`, `Stack` | [✓](2130-maximum-twin-sum-of-a-linked-list/solution.py) | [✓](2130-maximum-twin-sum-of-a-linked-list/solution.java) | [read](https://yral.dev/leetcode/maximum-twin-sum-of-a-linked-list) |
 | 2161 | [Partition Array According to Given Pivot](2161-partition-array-according-to-given-pivot/) | `Array`, `Two Pointers` | [✓](2161-partition-array-according-to-given-pivot/solution.py) | [✓](2161-partition-array-according-to-given-pivot/solution.java) | [read](https://yral.dev/leetcode/partition-array-according-to-given-pivot) |
