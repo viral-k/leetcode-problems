@@ -167,3 +167,32 @@ Checking every window is O(n·m), up to 25M character checks, which is slow in
 Python. Shift-And keeps one acceptance mask per character (built from position
 masks plus the mappings) and runs in O(n·m/64); n = m = 5000 takes about 2 ms
 in Python. Tradeoff: the Java needs a hand-written multi-word shift over a long[].
+
+## 2026-12-17 — 3872 compresses the differences into runs
+
+The first accepted version kept left/right run lengths per element and took
+1240 ms on LeetCode. Working on runs of equal differences moves most passes into
+C (map/compress): 2x faster on random input, about 12x on long runs. Tradeoff:
+the join condition at a run boundary is less obvious than the per-index version.
+
+## 2026-12-18 — 3500 uses a monotone convex hull trick
+
+The O(n^2) DP passes at n = 1000, but slopes and queries are both monotone, so
+the hull gives O(n) for a few more lines. Li Chao tree rejected: it handles any
+query order, which isn't needed here, and costs an extra log factor.
+
+## 2026-12-19 — 329 uses a topological sort instead of memoized DFS
+
+Both are O(m·n), but one path can cover all 40,000 cells, far past Python's
+recursion limit. Peeling cells in layers needs no recursion. Tradeoff: an extra
+pass to count larger neighbours. The first version used the 2D matrix and beat
+only 16% on LeetCode; a flat array with a -1 border is 2.5-3.7x faster locally.
+A DP over cells in sorted order was about as fast, but adds a log factor.
+
+## 2026-12-21 — 2060 stores gap sets as bitsets
+
+The state is (i, j, length gap), up to about 3.4M in total. In Python each
+(i, j) keeps its gaps as one big int, so reading a number is a single shift.
+Memoized recursion over single gaps was the alternative; it does the same work
+one state at a time. Tradeoff: the Java uses a plain boolean array instead, so
+the two versions look different.

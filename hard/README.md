@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 95 problems
+**Total:** 97 problems
 
 ## Problems
 
@@ -41,6 +41,7 @@
 | 301 | [Remove Invalid Parentheses](301-remove-invalid-parentheses/) | `String`, `Backtracking`, `Breadth-First Search` | [✓](301-remove-invalid-parentheses/solution.py) | [✓](301-remove-invalid-parentheses/solution.java) | [read](https://yral.dev/leetcode/remove-invalid-parentheses) |
 | 321 | [Create Maximum Number](321-create-maximum-number/) | `Array`, `Two Pointers`, `Stack`, `Greedy`, `Monotonic Stack` | [✓](321-create-maximum-number/solution.py) | [✓](321-create-maximum-number/solution.java) | [read](https://yral.dev/leetcode/create-maximum-number) |
 | 327 | [Count of Range Sum](327-count-of-range-sum/) | `Array`, `Binary Search`, `Divide and Conquer`, `Binary Indexed Tree`, `Segment Tree` | [✓](327-count-of-range-sum/solution.py) | [✓](327-count-of-range-sum/solution.java) | [read](https://yral.dev/leetcode/count-of-range-sum) |
+| 329 | [Longest Increasing Path in a Matrix](329-longest-increasing-path-in-a-matrix/) | `Array`, `Dynamic Programming`, `Depth-First Search`, `Breadth-First Search`, `Graph`, `Topological Sort`, `Memoization`, `Matrix` | [✓](329-longest-increasing-path-in-a-matrix/solution.py) | [✓](329-longest-increasing-path-in-a-matrix/solution.java) | [read](https://yral.dev/leetcode/longest-increasing-path-in-a-matrix) |
 | 887 | [Super Egg Drop](887-super-egg-drop/) | `Math`, `Dynamic Programming`, `Binary Search` | [✓](887-super-egg-drop/solution.py) | [✓](887-super-egg-drop/solution.java) | [read](https://yral.dev/leetcode/super-egg-drop) |
 | 940 | [Distinct Subsequences II](940-distinct-subsequences-ii/) | `String`, `Dynamic Programming`, `Counting` | [✓](940-distinct-subsequences-ii/solution.py) | [✓](940-distinct-subsequences-ii/solution.java) | [read](https://yral.dev/leetcode/distinct-subsequences-ii) |
 | 1096 | [Brace Expansion II](1096-brace-expansion-ii/) | `String`, `Backtracking`, `Stack`, `Breadth-First Search` | [✓](1096-brace-expansion-ii/solution.py) | [✓](1096-brace-expansion-ii/solution.java) | [read](https://yral.dev/leetcode/brace-expansion-ii) |
@@ -58,6 +59,7 @@
 | 1665 | [Minimum Initial Energy to Finish Tasks](1665-minimum-initial-energy-to-finish-tasks/) | `Array`, `Greedy`, `Sorting` | [✓](1665-minimum-initial-energy-to-finish-tasks/solution.py) | [✓](1665-minimum-initial-energy-to-finish-tasks/solution.java) | [read](https://yral.dev/leetcode/minimum-initial-energy-to-finish-tasks) |
 | 1840 | [Maximum Building Height](1840-maximum-building-height/) | `Array`, `Math`, `Greedy` | [✓](1840-maximum-building-height/solution.py) | [✓](1840-maximum-building-height/solution.java) | [read](https://yral.dev/leetcode/maximum-building-height) |
 | 1872 | [Stone Game VIII](1872-stone-game-viii/) | `Array`, `Math`, `Dynamic Programming`, `Prefix Sum`, `Game Theory`, `Suffix Maximum` | [✓](1872-stone-game-viii/solution.py) | [✓](1872-stone-game-viii/solution.java) | [read](https://yral.dev/leetcode/stone-game-viii) |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](2060-check-if-an-original-string-exists-given-two-encoded-strings/) | `String`, `Dynamic Programming` | [✓](2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.py) | [✓](2060-check-if-an-original-string-exists-given-two-encoded-strings/solution.java) | [read](https://yral.dev/leetcode/check-if-an-original-string-exists-given-two-encoded-strings) |
 | 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | `Union Find`, `Graph`, `Hash Set` | [✓](2076-process-restricted-friend-requests/solution.py) | [✓](2076-process-restricted-friend-requests/solution.java) | [read](https://yral.dev/leetcode/process-restricted-friend-requests) |
 | 2088 | [Count Fertile Pyramids in a Land](2088-count-fertile-pyramids-in-a-land/) | `Array`, `Dynamic Programming`, `Matrix` | [✓](2088-count-fertile-pyramids-in-a-land/solution.py) | [✓](2088-count-fertile-pyramids-in-a-land/solution.java) | [read](https://yral.dev/leetcode/count-fertile-pyramids-in-a-land) |
 | 2097 | [Valid Arrangement of Pairs](2097-valid-arrangement-of-pairs/) | `Array`, `Depth-First Search`, `Graph` | [✓](2097-valid-arrangement-of-pairs/solution.py) | [✓](2097-valid-arrangement-of-pairs/solution.java) | [read](https://yral.dev/leetcode/valid-arrangement-of-pairs) |

@@ -10,10 +10,10 @@ Every solution also has its own page at **[yral.dev/leetcode](https://yral.dev/l
 
 | Difficulty | Solved | Problems |
 |------------|--------|----------|
-| Easy       | 68      | [View](easy/README.md) |
+| Easy       | 69      | [View](easy/README.md) |
 | Medium     | 153      | [View](medium/README.md) |
-| Hard       | 95      | [View](hard/README.md) |
-| **Total**  | **316**  | |
+| Hard       | 97      | [View](hard/README.md) |
+| **Total**  | **319**  | |
 
 ## Topics Covered
 
