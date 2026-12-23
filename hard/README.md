@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 97 problems
+**Total:** 98 problems
 
 ## Problems
 
@@ -42,6 +42,7 @@
 | 321 | [Create Maximum Number](321-create-maximum-number/) | `Array`, `Two Pointers`, `Stack`, `Greedy`, `Monotonic Stack` | [✓](321-create-maximum-number/solution.py) | [✓](321-create-maximum-number/solution.java) | [read](https://yral.dev/leetcode/create-maximum-number) |
 | 327 | [Count of Range Sum](327-count-of-range-sum/) | `Array`, `Binary Search`, `Divide and Conquer`, `Binary Indexed Tree`, `Segment Tree` | [✓](327-count-of-range-sum/solution.py) | [✓](327-count-of-range-sum/solution.java) | [read](https://yral.dev/leetcode/count-of-range-sum) |
 | 329 | [Longest Increasing Path in a Matrix](329-longest-increasing-path-in-a-matrix/) | `Array`, `Dynamic Programming`, `Depth-First Search`, `Breadth-First Search`, `Graph`, `Topological Sort`, `Memoization`, `Matrix` | [✓](329-longest-increasing-path-in-a-matrix/solution.py) | [✓](329-longest-increasing-path-in-a-matrix/solution.java) | [read](https://yral.dev/leetcode/longest-increasing-path-in-a-matrix) |
+| 335 | [Self Crossing](335-self-crossing/) | `Array`, `Math`, `Geometry` | [✓](335-self-crossing/solution.py) | [✓](335-self-crossing/solution.java) | [read](https://yral.dev/leetcode/self-crossing) |
 | 887 | [Super Egg Drop](887-super-egg-drop/) | `Math`, `Dynamic Programming`, `Binary Search` | [✓](887-super-egg-drop/solution.py) | [✓](887-super-egg-drop/solution.java) | [read](https://yral.dev/leetcode/super-egg-drop) |
 | 940 | [Distinct Subsequences II](940-distinct-subsequences-ii/) | `String`, `Dynamic Programming`, `Counting` | [✓](940-distinct-subsequences-ii/solution.py) | [✓](940-distinct-subsequences-ii/solution.java) | [read](https://yral.dev/leetcode/distinct-subsequences-ii) |
 | 1096 | [Brace Expansion II](1096-brace-expansion-ii/) | `String`, `Backtracking`, `Stack`, `Breadth-First Search` | [✓](1096-brace-expansion-ii/solution.py) | [✓](1096-brace-expansion-ii/solution.java) | [read](https://yral.dev/leetcode/brace-expansion-ii) |
