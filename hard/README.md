@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 98 problems
+**Total:** 99 problems
 
 ## Problems
 
@@ -65,6 +65,7 @@
 | 2088 | [Count Fertile Pyramids in a Land](2088-count-fertile-pyramids-in-a-land/) | `Array`, `Dynamic Programming`, `Matrix` | [✓](2088-count-fertile-pyramids-in-a-land/solution.py) | [✓](2088-count-fertile-pyramids-in-a-land/solution.java) | [read](https://yral.dev/leetcode/count-fertile-pyramids-in-a-land) |
 | 2097 | [Valid Arrangement of Pairs](2097-valid-arrangement-of-pairs/) | `Array`, `Depth-First Search`, `Graph` | [✓](2097-valid-arrangement-of-pairs/solution.py) | [✓](2097-valid-arrangement-of-pairs/solution.java) | [read](https://yral.dev/leetcode/valid-arrangement-of-pairs) |
 | 2213 | [Longest Substring of One Repeating Character](2213-longest-substring-of-one-repeating-character/) | `String`, `Segment Tree`, `Divide and Conquer`, `Array` | [✓](2213-longest-substring-of-one-repeating-character/solution.py) | [✓](2213-longest-substring-of-one-repeating-character/solution.java) | [read](https://yral.dev/leetcode/longest-substring-of-one-repeating-character) |
+| 2262 | [Total Appeal of a String](2262-total-appeal-of-a-string/) | `Hash Table`, `String`, `Dynamic Programming` | [✓](2262-total-appeal-of-a-string/solution.py) | [✓](2262-total-appeal-of-a-string/solution.java) | [read](https://yral.dev/leetcode/total-appeal-of-a-string) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](2267-check-if-there-is-a-valid-parentheses-string-path/) | `Array`, `Dynamic Programming`, `Matrix`, `Bit Manipulation` | [✓](2267-check-if-there-is-a-valid-parentheses-string-path/solution.py) | [✓](2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) | [read](https://yral.dev/leetcode/check-if-there-is-a-valid-parentheses-string-path) |
 | 2301 | [Match Substring After Replacement](2301-match-substring-after-replacement/) | `Array`, `Hash Table`, `String`, `String Matching`, `Bit Manipulation` | [✓](2301-match-substring-after-replacement/solution.py) | [✓](2301-match-substring-after-replacement/solution.java) | [read](https://yral.dev/leetcode/match-substring-after-replacement) |
 | 2463 | [Minimum Total Distance Traveled](2463-minimum-total-distance-traveled/) | `Array`, `Dynamic Programming`, `Sorting` | [✓](2463-minimum-total-distance-traveled/solution.py) | [✓](2463-minimum-total-distance-traveled/solution.java) | [read](https://yral.dev/leetcode/minimum-total-distance-traveled) |
