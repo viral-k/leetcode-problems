@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 153 problems
+**Total:** 154 problems
 
 ## Problems
 
@@ -17,6 +17,7 @@
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | `Array`, `Binary Search` | [✓](153-find-minimum-in-rotated-sorted-array/solution.py) | [✓](153-find-minimum-in-rotated-sorted-array/solution.java) | [read](https://yral.dev/leetcode/find-minimum-in-rotated-sorted-array) |
 | 0192 | [Word Frequency](0192-word-frequency/) | `Shell`, `Sorting`, `Counting` | - | - | [read](https://yral.dev/leetcode/word-frequency) |
 | 223 | [Rectangle Area](223-rectangle-area/) | `Math`, `Geometry` | [✓](223-rectangle-area/solution.py) | [✓](223-rectangle-area/solution.java) | [read](https://yral.dev/leetcode/rectangle-area) |
+| 319 | [Bulb Switcher](319-bulb-switcher/) | `Math` | [✓](319-bulb-switcher/solution.py) | [✓](319-bulb-switcher/solution.java) | [read](https://yral.dev/leetcode/bulb-switcher) |
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | `Array`, `Hash Table`, `Bucket Sort` | [✓](347-top-k-frequent-elements/solution.py) | [✓](347-top-k-frequent-elements/solution.java) | [read](https://yral.dev/leetcode/top-k-frequent-elements) |
 | 396 | [Rotate Function](396-rotate-function/) | `Array`, `Math`, `Dynamic Programming` | [✓](396-rotate-function/solution.py) | [✓](396-rotate-function/solution.java) | [read](https://yral.dev/leetcode/rotate-function) |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | `Array`, `Math` | [✓](453-minimum-moves-to-equal-array-elements/solution.py) | [✓](453-minimum-moves-to-equal-array-elements/solution.java) | [read](https://yral.dev/leetcode/minimum-moves-to-equal-array-elements) |
