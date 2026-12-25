@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 154 problems
+**Total:** 155 problems
 
 ## Problems
 
@@ -23,6 +23,7 @@
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | `Array`, `Math` | [✓](453-minimum-moves-to-equal-array-elements/solution.py) | [✓](453-minimum-moves-to-equal-array-elements/solution.java) | [read](https://yral.dev/leetcode/minimum-moves-to-equal-array-elements) |
 | 462 | [Minimum Moves to Equal Array Elements II](462-minimum-moves-to-equal-array-elements-ii/) | `Array`, `Math`, `Sorting` | [✓](462-minimum-moves-to-equal-array-elements-ii/solution.py) | [✓](462-minimum-moves-to-equal-array-elements-ii/solution.java) | [read](https://yral.dev/leetcode/minimum-moves-to-equal-array-elements-ii) |
 | 486 | [Predict the Winner](486-predict-the-winner/) | `Array`, `Dynamic Programming`, `Recursion`, `Game Theory`, `Interval DP` | [✓](486-predict-the-winner/solution.py) | [✓](486-predict-the-winner/solution.java) | [read](https://yral.dev/leetcode/predict-the-winner) |
+| 672 | [Bulb Switcher II](672-bulb-switcher-ii/) | `Math`, `Bit Manipulation`, `Depth-First Search`, `Breadth-First Search` | [✓](672-bulb-switcher-ii/solution.py) | [✓](672-bulb-switcher-ii/solution.java) | [read](https://yral.dev/leetcode/bulb-switcher-ii) |
 | 678 | [Valid Parenthesis String](678-valid-parenthesis-string/) | `String`, `Dynamic Programming`, `Stack`, `Greedy` | [✓](678-valid-parenthesis-string/solution.py) | [✓](678-valid-parenthesis-string/solution.java) | [read](https://yral.dev/leetcode/valid-parenthesis-string) |
 | 788 | [Rotated Digits](788-rotated-digits/) | `Math`, `Dynamic Programming` | [✓](788-rotated-digits/solution.py) | [✓](788-rotated-digits/solution.java) | [read](https://yral.dev/leetcode/rotated-digits) |
 | 835 | [Image Overlap](835-image-overlap/) | `Array`, `Hash Table`, `Matrix` | [✓](835-image-overlap/solution.py) | [✓](835-image-overlap/solution.java) | [read](https://yral.dev/leetcode/image-overlap) |
