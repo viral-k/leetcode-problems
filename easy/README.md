@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 70 problems
+**Total:** 71 problems
 
 ## Problems
 
@@ -74,6 +74,7 @@
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | `Math`, `String`, `Simulation` | [✓](3754-concatenate-non-zero-digits-and-multiply-by-sum-i/solution.py) | [✓](3754-concatenate-non-zero-digits-and-multiply-by-sum-i/solution.java) | [read](https://yral.dev/leetcode/concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | 3783 | [Mirror Distance of an Integer](3783-mirror-distance-of-an-integer/) | `Math` | [✓](3783-mirror-distance-of-an-integer/solution.py) | [✓](3783-mirror-distance-of-an-integer/solution.java) | [read](https://yral.dev/leetcode/mirror-distance-of-an-integer) |
 | 3838 | [Weighted Word Mapping](3838-weighted-word-mapping/) | `Array`, `String`, `Hash Table` | [✓](3838-weighted-word-mapping/solution.py) | [✓](3838-weighted-word-mapping/solution.java) | [read](https://yral.dev/leetcode/weighted-word-mapping) |
+| 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/) | `Array`, `Hash Table`, `Sorting`, `Simulation` | [✓](3842-toggle-light-bulbs/solution.py) | [✓](3842-toggle-light-bulbs/solution.java) | [read](https://yral.dev/leetcode/toggle-light-bulbs) |
 | 3870 | [Count Commas in Range](3870-count-commas-in-range/) | `Math`, `Counting` | [✓](3870-count-commas-in-range/solution.py) | [✓](3870-count-commas-in-range/solution.java) | [read](https://yral.dev/leetcode/count-commas-in-range) |
 | 3875 | [Construct Uniform Parity Array I](3875-construct-uniform-parity-array-i/) | `Array`, `Math`, `Counting`, `Greedy` | [✓](3875-construct-uniform-parity-array-i/solution.py) | [✓](3875-construct-uniform-parity-array-i/solution.java) | [read](https://yral.dev/leetcode/construct-uniform-parity-array-i) |
 | 3884 | [First Matching Character from Both Ends](3884-first-matching-character-from-both-ends/) | `Two Pointers`, `String` | [✓](3884-first-matching-character-from-both-ends/solution.py) | [✓](3884-first-matching-character-from-both-ends/solution.java) | [read](https://yral.dev/leetcode/first-matching-character-from-both-ends) |
