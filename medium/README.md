@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 155 problems
+**Total:** 156 problems
 
 ## Problems
 
@@ -161,5 +161,6 @@
 | 3942 | [Minimum Operations to Sort a Permutation](3942-minimum-operations-to-sort-a-permutation/) | `Array` | [✓](3942-minimum-operations-to-sort-a-permutation/solution.py) | [✓](3942-minimum-operations-to-sort-a-permutation/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-sort-a-permutation) |
 | 3946 | [Maximum Number of Items from Sale I](3946-maximum-number-of-items-from-sale-i/) | `Array`, `Dynamic Programming`, `Greedy` | [✓](3946-maximum-number-of-items-from-sale-i/solution.py) | [✓](3946-maximum-number-of-items-from-sale-i/solution.java) | [read](https://yral.dev/leetcode/maximum-number-of-items-from-sale-i) |
 | 3947 | [Maximum Number of Items from Sale II](3947-maximum-number-of-items-from-sale-ii/) | `Array`, `Greedy`, `Sorting` | [✓](3947-maximum-number-of-items-from-sale-ii/solution.py) | [✓](3947-maximum-number-of-items-from-sale-ii/solution.java) | [read](https://yral.dev/leetcode/maximum-number-of-items-from-sale-ii) |
+| 3964 | [Minimum Lights to Illuminate a Road](3964-minimum-lights-to-illuminate-a-road/) | `Array`, `Prefix Sum`, `Greedy` | [✓](3964-minimum-lights-to-illuminate-a-road/solution.py) | [✓](3964-minimum-lights-to-illuminate-a-road/solution.java) | [read](https://yral.dev/leetcode/minimum-lights-to-illuminate-a-road) |
 | 3970 | [Shortest Path with at Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | `Graph`, `String`, `Heap (Priority Queue)`, `Shortest Path` | [✓](3970-shortest-path-with-at-most-k-consecutive-identical-characters/solution.py) | [✓](3970-shortest-path-with-at-most-k-consecutive-identical-characters/solution.java) | [read](https://yral.dev/leetcode/shortest-path-with-at-most-k-consecutive-identical-characters) |
 | 3983 | [Subsequence After One Replacement](3983-subsequence-after-one-replacement/) | `Two Pointers`, `String` | [✓](3983-subsequence-after-one-replacement/solution.py) | [✓](3983-subsequence-after-one-replacement/solution.java) | [read](https://yral.dev/leetcode/subsequence-after-one-replacement) |

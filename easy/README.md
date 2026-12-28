@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 71 problems
+**Total:** 72 problems
 
 ## Problems
 
@@ -78,4 +78,5 @@
 | 3870 | [Count Commas in Range](3870-count-commas-in-range/) | `Math`, `Counting` | [✓](3870-count-commas-in-range/solution.py) | [✓](3870-count-commas-in-range/solution.java) | [read](https://yral.dev/leetcode/count-commas-in-range) |
 | 3875 | [Construct Uniform Parity Array I](3875-construct-uniform-parity-array-i/) | `Array`, `Math`, `Counting`, `Greedy` | [✓](3875-construct-uniform-parity-array-i/solution.py) | [✓](3875-construct-uniform-parity-array-i/solution.java) | [read](https://yral.dev/leetcode/construct-uniform-parity-array-i) |
 | 3884 | [First Matching Character from Both Ends](3884-first-matching-character-from-both-ends/) | `Two Pointers`, `String` | [✓](3884-first-matching-character-from-both-ends/solution.py) | [✓](3884-first-matching-character-from-both-ends/solution.java) | [read](https://yral.dev/leetcode/first-matching-character-from-both-ends) |
+| 3894 | [Traffic Signal Color](3894-traffic-signal-color/) | `Math`, `String`, `Simulation` | [✓](3894-traffic-signal-color/solution.py) | [✓](3894-traffic-signal-color/solution.java) | [read](https://yral.dev/leetcode/traffic-signal-color) |
 | 3903 | [Smallest Stable Index I](3903-smallest-stable-index-i/) | `Array`, `Prefix Sum`, `Prefix Maximum`, `Suffix Minimum` | [✓](3903-smallest-stable-index-i/solution.py) | [✓](3903-smallest-stable-index-i/solution.java) | [read](https://yral.dev/leetcode/smallest-stable-index-i) |
