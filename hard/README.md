@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 99 problems
+**Total:** 100 problems
 
 ## Problems
 
@@ -91,6 +91,7 @@
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | `Array`, `Hash Table`, `Math`, `Dynamic Programming`, `Sliding Window`, `Heap (Priority Queue)` | [✓](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/solution.py) | [✓](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/solution.java) | [read](https://yral.dev/leetcode/minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | 3518 | [Smallest Palindromic Rearrangement II](3518-smallest-palindromic-rearrangement-ii/) | `String`, `Combinatorics`, `Greedy`, `Counting`, `Math` | [✓](3518-smallest-palindromic-rearrangement-ii/solution.py) | [✓](3518-smallest-palindromic-rearrangement-ii/solution.java) | [read](https://yral.dev/leetcode/smallest-palindromic-rearrangement-ii) |
 | 3525 | [Find X Value of Array II](3525-find-x-value-of-array-ii/) | `Array`, `Math`, `Segment Tree` | [✓](3525-find-x-value-of-array-ii/solution.py) | [✓](3525-find-x-value-of-array-ii/solution.java) | [read](https://yral.dev/leetcode/find-x-value-of-array-ii) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](3530-maximum-profit-from-valid-topological-order-in-dag/) | `Array`, `Dynamic Programming`, `Bit Manipulation`, `Graph`, `Topological Sort` | [✓](3530-maximum-profit-from-valid-topological-order-in-dag/solution.py) | [✓](3530-maximum-profit-from-valid-topological-order-in-dag/solution.java) | [read](https://yral.dev/leetcode/maximum-profit-from-valid-topological-order-in-dag) |
 | 3534 | [Path Existence Queries in a Graph II](3534-path-existence-queries-in-a-graph-ii/) | `Array`, `Binary Lifting`, `Sorting`, `Two Pointers`, `Greedy` | [✓](3534-path-existence-queries-in-a-graph-ii/solution.py) | [✓](3534-path-existence-queries-in-a-graph-ii/solution.java) | [read](https://yral.dev/leetcode/path-existence-queries-in-a-graph-ii) |
 | 3559 | [Number of Ways to Assign Edge Weights II](3559-number-of-ways-to-assign-edge-weights-ii/) | `Tree`, `Binary Lifting`, `Depth-First Search`, `Math` | [✓](3559-number-of-ways-to-assign-edge-weights-ii/solution.py) | [✓](3559-number-of-ways-to-assign-edge-weights-ii/solution.java) | [read](https://yral.dev/leetcode/number-of-ways-to-assign-edge-weights-ii) |
 | 3614 | [Process String with Special Operations II](3614-process-string-with-special-operations-ii/) | `String`, `Simulation` | [✓](3614-process-string-with-special-operations-ii/solution.py) | [✓](3614-process-string-with-special-operations-ii/solution.java) | [read](https://yral.dev/leetcode/process-string-with-special-operations-ii) |

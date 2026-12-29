@@ -196,3 +196,11 @@ The state is (i, j, length gap), up to about 3.4M in total. In Python each
 Memoized recursion over single gaps was the alternative; it does the same work
 one state at a time. Tradeoff: the Java uses a plain boolean array instead, so
 the two versions look different.
+
+## 2026-12-29: 3530 uses numpy in Python
+
+The subset DP is about 92 million transitions at n = 22. That runs in about
+0.2 s in Java, but a plain Python loop would take minutes. The Python fills one
+popcount layer at a time with numpy (0.25 s worst case). This is the first
+solution in the repo that imports numpy. LeetCode's Python 3 has it, but
+locally only python3.14 does. Tradeoff: the Python and Java code look different.
