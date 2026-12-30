@@ -2,7 +2,7 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 72 problems
+**Total:** 73 problems
 
 ## Problems
 
@@ -32,6 +32,7 @@
 | 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | `Array`, `Two Pointers`, `String` | [✓](1961-check-if-string-is-a-prefix-of-array/solution.py) | [✓](1961-check-if-string-is-a-prefix-of-array/solution.java) | [read](https://yral.dev/leetcode/check-if-string-is-a-prefix-of-array) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](1967-number-of-strings-that-appear-as-substrings-in-word/) | `Array`, `String`, `String Matching` | [✓](1967-number-of-strings-that-appear-as-substrings-in-word/solution.py) | [✓](1967-number-of-strings-that-appear-as-substrings-in-word/solution.java) | [read](https://yral.dev/leetcode/number-of-strings-that-appear-as-substrings-in-word) |
 | 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | `Array`, `Math`, `Number Theory` | [✓](1979-find-greatest-common-divisor-of-array/solution.py) | [✓](1979-find-greatest-common-divisor-of-array/solution.java) | [read](https://yral.dev/leetcode/find-greatest-common-divisor-of-array) |
+| 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array/) | `Array`, `Hash Table`, `String`, `Counting` | [✓](2053-kth-distinct-string-in-an-array/solution.py) | [✓](2053-kth-distinct-string-in-an-array/solution.java) | [read](https://yral.dev/leetcode/kth-distinct-string-in-an-array) |
 | 2078 | [Two Furthest Houses with Different Colors](2078-two-furthest-houses-with-different-colors/) | `Array`, `Greedy` | [✓](2078-two-furthest-houses-with-different-colors/solution.py) | [✓](2078-two-furthest-houses-with-different-colors/solution.java) | [read](https://yral.dev/leetcode/two-furthest-houses-with-different-colors) |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | `Array`, `Binary Search`, `Sorting` | [✓](2089-find-target-indices-after-sorting-array/solution.py) | [✓](2089-find-target-indices-after-sorting-array/solution.java) | [read](https://yral.dev/leetcode/find-target-indices-after-sorting-array) |
 | 2124 | [Check if All A's Appears Before All B's](2124-check-if-all-as-appears-before-all-bs/) | `String` | [✓](2124-check-if-all-as-appears-before-all-bs/solution.py) | [✓](2124-check-if-all-as-appears-before-all-bs/solution.java) | [read](https://yral.dev/leetcode/check-if-all-as-appears-before-all-bs) |
