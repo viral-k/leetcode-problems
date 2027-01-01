@@ -2,13 +2,14 @@
 
 [← Back to main README](../README.md)
 
-**Total:** 74 problems
+**Total:** 75 problems
 
 ## Problems
 
 | #   | Problem | Tags | Python | Java | Write-up |
 |-----|---------|------|--------|------|----------|
 | 020 | [Valid Parentheses](020-valid-parentheses/) | `String`, `Stack` | [✓](020-valid-parentheses/solution.py) | [✓](020-valid-parentheses/solution.java) | [read](https://yral.dev/leetcode/valid-parentheses) |
+| 278 | [First Bad Version](278-first-bad-version/) | `Binary Search` | [✓](278-first-bad-version/solution.py) | [✓](278-first-bad-version/solution.java) | [read](https://yral.dev/leetcode/first-bad-version) |
 | 0628 | [Maximum Product of Three Numbers](0628-maximum-product-of-three-numbers/) | `Array`, `Math`, `Sorting` | [✓](0628-maximum-product-of-three-numbers/solution.py) | [✓](0628-maximum-product-of-three-numbers/solution.java) | [read](https://yral.dev/leetcode/maximum-product-of-three-numbers) |
 | 657 | [Robot Return to Origin](657-robot-return-to-origin/) | `String`, `Simulation` | [✓](657-robot-return-to-origin/solution.py) | [✓](657-robot-return-to-origin/solution.java) | [read](https://yral.dev/leetcode/robot-return-to-origin) |
 | 696 | [Count Binary Substrings](696-count-binary-substrings/) | `String`, `Two Pointers` | [✓](696-count-binary-substrings/solution.py) | [✓](696-count-binary-substrings/solution.java) | [read](https://yral.dev/leetcode/count-binary-substrings) |
